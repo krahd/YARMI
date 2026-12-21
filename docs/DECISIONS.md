@@ -130,6 +130,14 @@ See `PROTOTYPE-V0-AUDIT.md`.
 
 Separation at volatile boundaries is required; speculative abstraction is not. The first revised-original station should remain small enough to understand and play.
 
+## D18 — Introduce objects and new gestures during performance
+
+Direct instruction from Tomas Laurenzo, 21 December 2026 (America/Montevideo): real-time introduction and assignment of newly defined gestures, alongside arbitrary physical objects, is a desired Super YARMI capability.
+
+Performers should be able to define and introduce new gestures while playing and assign or revise their musical roles. This extends the gesture vocabulary itself; it is broader than adding a measured channel or rebinding a gesture from a fixed catalogue.
+
+How gestures are defined, represented, recognised and assigned remains open. This decision does not select a learning or recognition method or claim an implemented capability. The first-station milestone and the implementation order in `DEVELOPMENT.md` remain unchanged.
+
 ## Current first-iteration decomposition
 
 ```text

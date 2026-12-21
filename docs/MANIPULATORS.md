@@ -4,7 +4,7 @@ A **Manipulator** is a performer-controlled source that can be bound to one or m
 
 A manipulator does not imply a fiducial marker, a physical object, rotation, or any particular sensing technology. A manipulator may be realised by an arbitrary physical object selected at runtime, a traditional fiducial, a hand, touch, a virtual object, a MIDI controller, or another source.
 
-The central relation is:
+The direct channel-binding relation is:
 
 ```text
 performer-controlled source
@@ -23,7 +23,15 @@ musical element / parameter
 
 Examples of observable channels include translation, in-plane rotation, 3D orientation, distance, relative position, speed, contact, hand gesture, pressure, or a device-specific control value. No single channel is mandatory. A tracker or sensing adapter should expose only the channels it can estimate with useful confidence.
 
-## Runtime assignment
+## Gestures introduced during performance
+
+The desired Super YARMI interaction includes introducing newly defined gestures during performance, as well as arbitrary physical objects, and assigning or revising their musical roles while playing (see `DECISIONS.md`, D18).
+
+A measured channel such as position or rotation describes an aspect of an action. Defining a new gesture is distinct from adding a channel or changing the musical assignment of a pre-existing gesture; the repertoire is not confined to a fixed vocabulary prepared in advance.
+
+The definition, representation and recognition methods remain open. No learning algorithm or completed implementation is implied. The first implementation target below and the existing development sequence remain unchanged.
+
+## Runtime object assignment
 
 The intended fiducial-less interaction is:
 

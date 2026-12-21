@@ -40,6 +40,7 @@ Do not leave contradictions behind. A material decision change must update every
 - The first station uses freely arranged tracks, explicit musical periods independent of geometry, visible current-time cursors, track components/effects, immediate components/effects, global/station controls and manipulators.
 - A **Manipulator** is a performer-controlled source bound to a manipulable musical element/parameter. Rotation is only one possible channel.
 - Runtime-selected arbitrary physical objects can become manipulators without semantic object recognition, subject to observable-feature/confidence constraints.
+- The desired Super YARMI interaction also includes defining and assigning new gestures during performance (D18), beyond a fixed gesture vocabulary. Definition and recognition methods remain open; the first-station implementation order is unchanged.
 - The existing `codex/playable-prototype-v0` branch is a technology spike. **Do not merge it wholesale.** Reuse infrastructure selectively; the 4×16 grid may later become a station component.
 - JUCE is a useful portable process/audio/MIDI host, not the ontology of a station. Native ARKit/ARCore, openFrameworks or other manifestation-specific runtimes may coexist.
 - libpd is the first local DSP candidate behind a replaceable output boundary.

@@ -92,6 +92,8 @@ The station binds available manipulator channels to its own musical components. 
 
 Markerless runtime acquisition of a suitable arbitrary physical object is a **current first-station requirement**, not merely a future possibility. The first implementation targets reliable 2D/2.5D channels and visible confidence rather than universal arbitrary-object 6-DoF.
 
+The broader Super YARMI interaction direction includes defining and assigning new gestures during performance, alongside runtime introduction of arbitrary objects (D18). This extends the gesture vocabulary itself. Definition and recognition methods remain open; the first-station boundary and implementation order above are unchanged.
+
 See `MANIPULATORS.md`.
 
 ## Timing
